@@ -1,0 +1,43 @@
+name: coin_flip
+description: "A new Flutter project."
+
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.1
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_animate: ^4.1.1
+  audioplayers: ^5.2.1
+  vibration: ^2.0.0
+  shared_preferences: ^2.2.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  # الخطوط
+  fonts:
+    - family: Cairo
+      fonts:
+        - asset: assets/fonts/Cairo-Regular.ttf
+          weight: 400
+  # الأصول (الاصوات والصور)
+  assets:
+    - assets/
+    - assets/sounds/
+    - assets/fonts/
+
+  # التصريح بالأصوات (لـ Android)
+  #
+  # أضف هذا في android/app/src/main/AndroidManifest.xml:
+  # <uses-permission android:name="android.permission.VIBRATE" />
+  # <uses-permission android:name="android.permission.INTERNET" />
